@@ -1,0 +1,222 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				},
+				{
+					"build" : "dwa_planner_stanley__py",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley/dwa_planner_stanley__py",
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "dwa_planner_stanley",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_core_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_core_node-ba74cc9c98ef2613f0c2.json",
+					"name" : "dwa_core_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley-ac11c6d8833258829386.json",
+					"name" : "dwa_planner_stanley",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__cpp-606e6f004e587f903eb6.json",
+					"name" : "dwa_planner_stanley__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "dwa_planner_stanley__py::@6ea23a8c2837fd44dcbe",
+					"jsonFile" : "target-dwa_planner_stanley__py-290c7e4f4e869f75b030.json",
+					"name" : "dwa_planner_stanley__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__python::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__python-47256c2866d5c9bafa25.json",
+					"name" : "dwa_planner_stanley__python",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_generator_c-b0d787755e9c11b26867.json",
+					"name" : "dwa_planner_stanley__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_c-d29ead47df03a8b14e25.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_c__pyext-298faf7c96684f521334.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_cpp-91a922d6d372bec0063f.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_fastrtps_c-25820fd71a3c6b7ddac0.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_fastrtps_c__pyext-e9cf0ee2996097f4b90a.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_fastrtps_cpp-a65b2d9e064901e8a641.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_introspection_c-ecbe7db7d39c99dc7d5c.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_introspection_c__pyext-61be7f8d1b6c0f470e0c.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley__rosidl_typesupport_introspection_cpp-ad544b84f0b84c9b113b.json",
+					"name" : "dwa_planner_stanley__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dwa_planner_stanley_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dwa_planner_stanley_uninstall-91f37960fb072a6259c8.json",
+					"name" : "dwa_planner_stanley_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-4a08c60ff79c65229cfb.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley",
+		"source" : "/home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

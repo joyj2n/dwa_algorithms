@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating dwa_planner.egg-info
+writing dwa_planner.egg-info/PKG-INFO
+writing dependency_links to dwa_planner.egg-info/dependency_links.txt
+writing entry points to dwa_planner.egg-info/entry_points.txt
+writing requirements to dwa_planner.egg-info/requires.txt
+writing top-level names to dwa_planner.egg-info/top_level.txt
+writing manifest file 'dwa_planner.egg-info/SOURCES.txt'
+reading manifest file 'dwa_planner.egg-info/SOURCES.txt'
+writing manifest file 'dwa_planner.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/lib/python3.8/site-packages/site.py
+Creating /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/lib/python3.8/site-packages/dwa-planner.egg-link (link to .)
+Installing dwa_node script to /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/bin
+
+Installed /home/user/sdl_f1tenth_dwa_ws/build/dwa_planner
+running symlink_data
+creating /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/share/ament_index
+creating /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/share/ament_index/resource_index
+creating /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/share/ament_index/resource_index/packages
+symbolically linking /home/user/sdl_f1tenth_dwa_ws/build/dwa_planner/resource/dwa_planner -> /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/share/ament_index/resource_index/packages
+symbolically linking /home/user/sdl_f1tenth_dwa_ws/build/dwa_planner/package.xml -> /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/share/dwa_planner
+creating /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/share/dwa_planner/launch
+symbolically linking /home/user/sdl_f1tenth_dwa_ws/build/dwa_planner/launch/dwa_planner.py -> /home/user/sdl_f1tenth_dwa_ws/install/dwa_planner/share/dwa_planner/launch

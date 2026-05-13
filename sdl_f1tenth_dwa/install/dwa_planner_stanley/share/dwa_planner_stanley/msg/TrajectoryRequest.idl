@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from dwa_planner_stanley/msg/TrajectoryRequest.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module dwa_planner_stanley {
+  module msg {
+    @verbatim (language="comment", text=
+      " TrajectoryRequest.msg")
+    struct TrajectoryRequest {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        " [x, y, yaw, velocity, steering]")
+      sequence<float> current_state;
+
+      @verbatim (language="comment", text=
+        " [x, y]")
+      sequence<float> goal_point;
+
+      @verbatim (language="comment", text=
+        " [x1, y1, x2, y2, ...]")
+      sequence<float> obstacles;
+
+      int32 num_trajectories;
+
+      float predict_time;
+    };
+  };
+};

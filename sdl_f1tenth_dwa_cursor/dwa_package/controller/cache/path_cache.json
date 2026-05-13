@@ -1,0 +1,1 @@
+{"algorithm": "A*", "path_planner_parameters": "-sd 3.0 -i 0.2 -w 1.0 -h_type manhattan -df 10", "track_name": "f1_circuit_obstacle", "timestamp": "2025-04-30T18:23:49.865814", "planning_time": 1.129149}

@@ -1,0 +1,169 @@
+[0.133s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'dwa_planner_stanley']
+[0.133s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f192c1e60d0>>, merge_install=False, metas=['./colcon.meta'], mixin=None, mixin_files=None, mixin_verb=('build',), packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=['dwa_planner_stanley'], packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=24, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f192c1e60d0>, verb_name='build', verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f192c12db50>)
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.230s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.230s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user/sdl_f1tenth_dwa'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.230s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/dwa_planner_stanley) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dwa_planner_stanley' with type 'ros.ament_cmake' and name 'dwa_planner_stanley'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.241s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.260s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 19 installed packages in /home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install
+[0.260s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/user/ros2_ws/install
+[0.260s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/user/ros2_main_ws/install
+[0.261s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 19 installed packages in /home/user/carla-ros-bridge/install
+[0.262s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 263 installed packages in /opt/ros/foxy
+[0.263s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'cmake_target' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'cmake_clean_cache' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'cmake_clean_first' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'cmake_force_configure' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'ament_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'catkin_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'dwa_planner_stanley' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.294s] DEBUG:colcon.colcon_core.verb:Building package 'dwa_planner_stanley' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley', 'merge_install': False, 'path': '/home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley', 'symlink_install': False, 'test_result_base': None}
+[0.294s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.295s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.295s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley' with build type 'ament_cmake'
+[0.295s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley'
+[0.296s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.297s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.297s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.306s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/rqt_carla_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_waypoint_publisher:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ackermann_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_bridge:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_spawn_objects:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_manual_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ad_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/ros_compatibility:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_walker_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_twist_to_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_scenario_runner:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_common:/home/user/ros2_ws/install/ros2_practice:/home/user/ros2_main_ws/install/ros2_main_pc:/home/user/carla-ros-bridge/install/carla_ad_demo:/home/user/carla-ros-bridge/install/rviz_carla_plugin:/home/user/carla-ros-bridge/install/rqt_carla_control:/home/user/carla-ros-bridge/install/pcl_recorder:/home/user/carla-ros-bridge/install/carla_waypoint_publisher:/home/user/carla-ros-bridge/install/carla_ackermann_control:/home/user/carla-ros-bridge/install/carla_ros_bridge:/home/user/carla-ros-bridge/install/carla_spawn_objects:/home/user/carla-ros-bridge/install/carla_manual_control:/home/user/carla-ros-bridge/install/carla_ad_agent:/home/user/carla-ros-bridge/install/ros_compatibility:/home/user/carla-ros-bridge/install/carla_waypoint_types:/home/user/carla-ros-bridge/install/carla_walker_agent:/home/user/carla-ros-bridge/install/carla_twist_to_control:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner_types:/home/user/carla-ros-bridge/install/carla_ackermann_msgs:/home/user/carla-ros-bridge/install/carla_msgs:/home/user/carla-ros-bridge/install/carla_common:/opt/ros/foxy /usr/bin/cmake --build /home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley -- -j24 -l24
+[7.151s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/rqt_carla_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_waypoint_publisher:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ackermann_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_bridge:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_spawn_objects:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_manual_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ad_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/ros_compatibility:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_walker_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_twist_to_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_scenario_runner:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_common:/home/user/ros2_ws/install/ros2_practice:/home/user/ros2_main_ws/install/ros2_main_pc:/home/user/carla-ros-bridge/install/carla_ad_demo:/home/user/carla-ros-bridge/install/rviz_carla_plugin:/home/user/carla-ros-bridge/install/rqt_carla_control:/home/user/carla-ros-bridge/install/pcl_recorder:/home/user/carla-ros-bridge/install/carla_waypoint_publisher:/home/user/carla-ros-bridge/install/carla_ackermann_control:/home/user/carla-ros-bridge/install/carla_ros_bridge:/home/user/carla-ros-bridge/install/carla_spawn_objects:/home/user/carla-ros-bridge/install/carla_manual_control:/home/user/carla-ros-bridge/install/carla_ad_agent:/home/user/carla-ros-bridge/install/ros_compatibility:/home/user/carla-ros-bridge/install/carla_waypoint_types:/home/user/carla-ros-bridge/install/carla_walker_agent:/home/user/carla-ros-bridge/install/carla_twist_to_control:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner_types:/home/user/carla-ros-bridge/install/carla_ackermann_msgs:/home/user/carla-ros-bridge/install/carla_msgs:/home/user/carla-ros-bridge/install/carla_common:/opt/ros/foxy /usr/bin/cmake --build /home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley -- -j24 -l24
+[7.161s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/rqt_carla_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_waypoint_publisher:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ackermann_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_bridge:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_spawn_objects:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_manual_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ad_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/ros_compatibility:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_walker_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_twist_to_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_scenario_runner:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_common:/home/user/ros2_ws/install/ros2_practice:/home/user/ros2_main_ws/install/ros2_main_pc:/home/user/carla-ros-bridge/install/carla_ad_demo:/home/user/carla-ros-bridge/install/rviz_carla_plugin:/home/user/carla-ros-bridge/install/rqt_carla_control:/home/user/carla-ros-bridge/install/pcl_recorder:/home/user/carla-ros-bridge/install/carla_waypoint_publisher:/home/user/carla-ros-bridge/install/carla_ackermann_control:/home/user/carla-ros-bridge/install/carla_ros_bridge:/home/user/carla-ros-bridge/install/carla_spawn_objects:/home/user/carla-ros-bridge/install/carla_manual_control:/home/user/carla-ros-bridge/install/carla_ad_agent:/home/user/carla-ros-bridge/install/ros_compatibility:/home/user/carla-ros-bridge/install/carla_waypoint_types:/home/user/carla-ros-bridge/install/carla_walker_agent:/home/user/carla-ros-bridge/install/carla_twist_to_control:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner_types:/home/user/carla-ros-bridge/install/carla_ackermann_msgs:/home/user/carla-ros-bridge/install/carla_msgs:/home/user/carla-ros-bridge/install/carla_common:/opt/ros/foxy /usr/bin/cmake --install /home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley
+[7.255s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dwa_planner_stanley)
+[7.256s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/rqt_carla_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_waypoint_publisher:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ackermann_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_bridge:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_spawn_objects:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_manual_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ad_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/ros_compatibility:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_walker_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_twist_to_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_scenario_runner:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_common:/home/user/ros2_ws/install/ros2_practice:/home/user/ros2_main_ws/install/ros2_main_pc:/home/user/carla-ros-bridge/install/carla_ad_demo:/home/user/carla-ros-bridge/install/rviz_carla_plugin:/home/user/carla-ros-bridge/install/rqt_carla_control:/home/user/carla-ros-bridge/install/pcl_recorder:/home/user/carla-ros-bridge/install/carla_waypoint_publisher:/home/user/carla-ros-bridge/install/carla_ackermann_control:/home/user/carla-ros-bridge/install/carla_ros_bridge:/home/user/carla-ros-bridge/install/carla_spawn_objects:/home/user/carla-ros-bridge/install/carla_manual_control:/home/user/carla-ros-bridge/install/carla_ad_agent:/home/user/carla-ros-bridge/install/ros_compatibility:/home/user/carla-ros-bridge/install/carla_waypoint_types:/home/user/carla-ros-bridge/install/carla_walker_agent:/home/user/carla-ros-bridge/install/carla_twist_to_control:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner_types:/home/user/carla-ros-bridge/install/carla_ackermann_msgs:/home/user/carla-ros-bridge/install/carla_msgs:/home/user/carla-ros-bridge/install/carla_common:/opt/ros/foxy /usr/bin/cmake --install /home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley
+[7.258s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley' for CMake module files
+[7.258s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley' for CMake config files
+[7.258s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_planner_stanley', 'cmake_prefix_path')
+[7.258s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/cmake_prefix_path.ps1'
+[7.259s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/cmake_prefix_path.dsv'
+[7.259s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/cmake_prefix_path.sh'
+[7.260s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib'
+[7.260s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_planner_stanley', 'ld_library_path_lib')
+[7.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/ld_library_path_lib.ps1'
+[7.260s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/ld_library_path_lib.dsv'
+[7.260s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/ld_library_path_lib.sh'
+[7.260s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/bin'
+[7.260s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/pkgconfig/dwa_planner_stanley.pc'
+[7.261s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages'
+[7.261s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_planner_stanley', 'pythonpath')
+[7.261s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/pythonpath.ps1'
+[7.261s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/pythonpath.dsv'
+[7.261s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/pythonpath.sh'
+[7.261s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/bin'
+[7.261s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.ps1'
+[7.262s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.dsv'
+[7.262s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.sh'
+[7.263s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.bash'
+[7.263s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.zsh'
+[7.263s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/colcon-core/packages/dwa_planner_stanley)
+[7.264s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dwa_planner_stanley)
+[7.264s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley' for CMake module files
+[7.264s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley' for CMake config files
+[7.264s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_planner_stanley', 'cmake_prefix_path')
+[7.264s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/cmake_prefix_path.ps1'
+[7.265s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/cmake_prefix_path.dsv'
+[7.265s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/cmake_prefix_path.sh'
+[7.265s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib'
+[7.265s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_planner_stanley', 'ld_library_path_lib')
+[7.265s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/ld_library_path_lib.ps1'
+[7.265s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/ld_library_path_lib.dsv'
+[7.266s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/ld_library_path_lib.sh'
+[7.266s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/bin'
+[7.266s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/pkgconfig/dwa_planner_stanley.pc'
+[7.266s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages'
+[7.266s] Level 1:colcon.colcon_core.shell:create_environment_hook('dwa_planner_stanley', 'pythonpath')
+[7.266s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/pythonpath.ps1'
+[7.266s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/pythonpath.dsv'
+[7.266s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/hook/pythonpath.sh'
+[7.267s] Level 1:colcon.colcon_core.environment:checking '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/bin'
+[7.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.ps1'
+[7.267s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.dsv'
+[7.267s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.sh'
+[7.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.bash'
+[7.268s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.zsh'
+[7.268s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/colcon-core/packages/dwa_planner_stanley)
+[7.268s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.268s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.268s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[7.268s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[7.274s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[7.274s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[7.274s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[7.286s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[7.287s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/sdl_f1tenth_dwa/install/local_setup.ps1'
+[7.288s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/sdl_f1tenth_dwa/install/_local_setup_util_ps1.py'
+[7.288s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/sdl_f1tenth_dwa/install/setup.ps1'
+[7.290s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/sdl_f1tenth_dwa/install/local_setup.sh'
+[7.290s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/sdl_f1tenth_dwa/install/_local_setup_util_sh.py'
+[7.290s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/sdl_f1tenth_dwa/install/setup.sh'
+[7.291s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/sdl_f1tenth_dwa/install/local_setup.bash'
+[7.292s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/sdl_f1tenth_dwa/install/setup.bash'
+[7.293s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/sdl_f1tenth_dwa/install/local_setup.zsh'
+[7.293s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/sdl_f1tenth_dwa/install/setup.zsh'

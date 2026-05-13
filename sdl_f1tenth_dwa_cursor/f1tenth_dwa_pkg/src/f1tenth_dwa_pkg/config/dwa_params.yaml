@@ -1,0 +1,51 @@
+/**:
+  ros__parameters:
+    # DWA Parameters
+    look_ahead_point: 5              # Number of points to look ahead in the path
+    max_speed_ms: 3.0                # Maximum speed (m/s)
+    min_speed_ms: 0.5                # Minimum speed (m/s)
+    max_accel_ms: 1.5                # Maximum acceleration (m/s^2)
+    max_steering_rad: 0.4189         # Maximum steering angle (rad) - about 24 degrees
+    min_steering_rad: -0.4189        # Minimum steering angle (rad) - about -24 degrees
+    max_steering_rate_rad: 1.0       # Maximum steering rate (rad/s)
+    wheelbase: 0.3302                # Wheelbase of the vehicle (m)
+    num_speed_sample: 5              # Number of speed samples
+    num_steering_sample: 9           # Number of steering samples
+    predict_time: 1.5                # Prediction time horizon (s)
+    dt: 0.1                          # Time step for simulation (s)
+    
+    # Cost weights
+    weight_to_goal: 0.7              # Weight for the heading cost
+    weight_speed: 0.2                # Weight for the speed cost
+    weight_obstacle: 1.0             # Weight for the obstacle cost
+    
+    # DWA Windows
+    steer_window_rad: 0.3            # Steering angle window (rad)
+    velocity_window_ms: 1.0          # Velocity window (m/s)
+    
+    # Grid parameters for obstacle detection
+    grid_size: 0.05                  # Grid size (m)
+    grid_forward_range: 5.0          # Forward range of the grid (m)
+    grid_backward_range: 1.0         # Backward range of the grid (m)
+    grid_side_range: 2.0             # Side range of the grid (m)
+    
+    # Vehicle parameters
+    vehicle_width: 0.2032            # Vehicle width (m)
+    vehicle_length: 0.3302           # Vehicle length (m)
+    
+    # Safety parameters
+    safety_radius: 0.3               # Safety radius around vehicle (m)
+    
+    # Global path parameters
+    global_path_file: "track_center.npy"  # Default global path file
+    
+    # Topic names
+    scan_topic: "/scan"              # Laser scan topic
+    odom_topic: "/odom"              # Odometry topic
+    global_path_topic: "/global_path"  # Global path topic
+    cmd_topic: "/drive"              # Command topic
+    
+    # Visualization
+    publish_candidates: true         # Publish candidate trajectories for visualization
+    candidates_topic: "/dwa/candidates"  # Candidate trajectories topic
+    best_trajectory_topic: "/dwa/best_trajectory"  # Best trajectory topic 

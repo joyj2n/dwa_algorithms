@@ -1,0 +1,5 @@
+{
+    "type": "DWA",
+    "params": "max_speed 11.11111111111111 min_speed 1.3888888888888888 max_steer_angle 70.0 max_accel 0.05555555555555556 max_steer_change 20.0 v_resolution 0.2777777777777778 steer_resolution 5.0 dt 0.1 predict_time 5.0 obstacle_radius 1.0 heading_weight 0.8 clearance_weight 0.1 velocity_weight 0.8 goal_tolerance 0.3 speed_kmh 40 lah 5 brake 0.3 throttle 0.75 steering 0.8 wheelbase 2.7 name None",
+    "time": "2025-04-24 15:19:23.515310"
+}

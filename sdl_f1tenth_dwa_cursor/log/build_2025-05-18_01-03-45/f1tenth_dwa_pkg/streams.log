@@ -1,0 +1,67 @@
+[0.416s] Invoking command in '/home/user/sdl_f1tenth_dwa_cursor': PYTHONPATH=/home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/f1tenth_dwa_pkg build --build-base /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build install --record /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/install.log --single-version-externally-managed install_data
+[0.565s] running egg_info
+[0.566s] creating build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info
+[0.566s] writing build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/PKG-INFO
+[0.566s] writing dependency_links to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/dependency_links.txt
+[0.566s] writing entry points to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/entry_points.txt
+[0.566s] writing requirements to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/requires.txt
+[0.566s] writing top-level names to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/top_level.txt
+[0.567s] writing manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+[0.587s] reading manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+[0.587s] writing manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+[0.588s] running build
+[0.588s] running build_py
+[0.588s] creating /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build
+[0.588s] creating /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib
+[0.588s] creating /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg
+[0.588s] copying src/f1tenth_dwa_pkg/dwa_stanley_node.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg
+[0.588s] copying src/f1tenth_dwa_pkg/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg
+[0.588s] copying src/f1tenth_dwa_pkg/launch_dwa_stanley.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg
+[0.588s] creating /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils
+[0.588s] copying src/f1tenth_dwa_pkg/utils/laser_scan_helper.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils
+[0.588s] copying src/f1tenth_dwa_pkg/utils/visualization.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils
+[0.588s] copying src/f1tenth_dwa_pkg/utils/vehicle_model.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils
+[0.588s] copying src/f1tenth_dwa_pkg/utils/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils
+[0.588s] creating /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller
+[0.589s] copying src/f1tenth_dwa_pkg/controller/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller
+[0.589s] creating /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+[0.589s] copying src/f1tenth_dwa_pkg/controller/algorithm/dwa_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+[0.589s] copying src/f1tenth_dwa_pkg/controller/algorithm/dwa_core_py.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+[0.589s] copying src/f1tenth_dwa_pkg/controller/algorithm/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+[0.589s] copying src/f1tenth_dwa_pkg/controller/algorithm/stanley_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+[0.589s] running install
+[0.589s] running install_lib
+[0.589s] creating /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg
+[0.589s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/dwa_stanley_node.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg
+[0.589s] creating /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils
+[0.589s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils/laser_scan_helper.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils
+[0.589s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils/visualization.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils/vehicle_model.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/utils/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils
+[0.590s] creating /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller
+[0.590s] creating /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/dwa_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/dwa_core_py.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/stanley_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg
+[0.590s] copying /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/launch_dwa_stanley.py -> /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg
+[0.590s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/dwa_stanley_node.py to dwa_stanley_node.cpython-38.pyc
+[0.592s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils/laser_scan_helper.py to laser_scan_helper.cpython-38.pyc
+[0.592s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils/visualization.py to visualization.cpython-38.pyc
+[0.592s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils/vehicle_model.py to vehicle_model.cpython-38.pyc
+[0.593s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/utils/__init__.py to __init__.cpython-38.pyc
+[0.593s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/dwa_controller.py to dwa_controller.cpython-38.pyc
+[0.593s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/dwa_core_py.py to dwa_core_py.cpython-38.pyc
+[0.594s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/__init__.py to __init__.cpython-38.pyc
+[0.594s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/stanley_controller.py to stanley_controller.cpython-38.pyc
+[0.594s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/__init__.py to __init__.cpython-38.pyc
+[0.594s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/__init__.py to __init__.cpython-38.pyc
+[0.594s] byte-compiling /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/launch_dwa_stanley.py to launch_dwa_stanley.cpython-38.pyc
+[0.595s] running install_data
+[0.595s] creating /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/share/ament_index
+[0.595s] creating /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/share/ament_index/resource_index
+[0.595s] creating /home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/share/ament_index/resource_index/packages
+[0.595s] error: can't copy 'resource/f1tenth_dwa_pkg': doesn't exist or not a regular file
+[0.605s] Invoked command in '/home/user/sdl_f1tenth_dwa_cursor' returned '1': PYTHONPATH=/home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/f1tenth_dwa_pkg build --build-base /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build install --record /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/install.log --single-version-externally-managed install_data

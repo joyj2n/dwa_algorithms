@@ -1,0 +1,4 @@
+[console_scripts]
+dwa_stanley_node = f1tenth_dwa_pkg.controller.dwa_stanley_node:main
+rviz2_visualization = f1tenth_dwa_pkg.visualization.visualization_node:main
+

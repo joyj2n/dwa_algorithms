@@ -1,0 +1,46 @@
+[0.408s] Invoking command in '/home/user/sdl_f1tenth_dwa_ws/src/dwa_planner': PYTHONPATH=/home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/dwa_planner build --build-base /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build install --record /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/install.log --single-version-externally-managed install_data
+[0.546s] running egg_info
+[0.546s] creating build/dwa_planner/dwa_planner.egg-info
+[0.546s] writing build/dwa_planner/dwa_planner.egg-info/PKG-INFO
+[0.546s] writing dependency_links to build/dwa_planner/dwa_planner.egg-info/dependency_links.txt
+[0.546s] writing entry points to build/dwa_planner/dwa_planner.egg-info/entry_points.txt
+[0.546s] writing requirements to build/dwa_planner/dwa_planner.egg-info/requires.txt
+[0.546s] writing top-level names to build/dwa_planner/dwa_planner.egg-info/top_level.txt
+[0.547s] writing manifest file 'build/dwa_planner/dwa_planner.egg-info/SOURCES.txt'
+[0.567s] reading manifest file 'build/dwa_planner/dwa_planner.egg-info/SOURCES.txt'
+[0.567s] writing manifest file 'build/dwa_planner/dwa_planner.egg-info/SOURCES.txt'
+[0.567s] running build
+[0.567s] running build_py
+[0.567s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build
+[0.567s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/lib
+[0.567s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/lib/dwa_planner
+[0.567s] copying dwa_planner/dwa_node.py -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/lib/dwa_planner
+[0.567s] copying dwa_planner/__init__.py -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/lib/dwa_planner
+[0.567s] running build_scripts
+[0.567s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/scripts-3.8
+[0.567s] copying and adjusting dwa_planner/dwa_node.py -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/scripts-3.8
+[0.567s] changing mode of /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/scripts-3.8/dwa_node.py from 664 to 775
+[0.567s] running install
+[0.568s] running install_lib
+[0.568s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages/dwa_planner
+[0.568s] copying /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/lib/dwa_planner/dwa_node.py -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages/dwa_planner
+[0.568s] copying /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/lib/dwa_planner/__init__.py -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages/dwa_planner
+[0.569s] byte-compiling /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages/dwa_planner/dwa_node.py to dwa_node.cpython-38.pyc
+[0.572s] byte-compiling /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages/dwa_planner/__init__.py to __init__.cpython-38.pyc
+[0.572s] running install_data
+[0.572s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/share/ament_index
+[0.572s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/share/ament_index/resource_index
+[0.572s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/share/ament_index/resource_index/packages
+[0.572s] copying resource/dwa_planner -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/share/ament_index/resource_index/packages
+[0.572s] copying package.xml -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/share/dwa_planner
+[0.572s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/share/dwa_planner/launch
+[0.572s] copying launch/dwa_planner.py -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/share/dwa_planner/launch
+[0.572s] running install_egg_info
+[0.573s] Copying build/dwa_planner/dwa_planner.egg-info to /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages/dwa_planner-0.0.1-py3.8.egg-info
+[0.574s] running install_scripts
+[0.583s] creating /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/bin
+[0.583s] copying /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build/scripts-3.8/dwa_node.py -> /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/bin
+[0.583s] changing mode of /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/bin/dwa_node.py to 775
+[0.584s] Installing dwa_planner_node script to /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/bin
+[0.584s] writing list of installed files to '/home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/install.log'
+[0.595s] Invoked command in '/home/user/sdl_f1tenth_dwa_ws/src/dwa_planner' returned '0': PYTHONPATH=/home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/install/dwa_planner/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/dwa_planner build --build-base /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/build install --record /home/user/sdl_f1tenth_dwa_ws/src/dwa_planner/build/dwa_planner/install.log --single-version-externally-managed install_data

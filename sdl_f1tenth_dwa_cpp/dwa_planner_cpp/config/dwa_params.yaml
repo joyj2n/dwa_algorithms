@@ -1,0 +1,31 @@
+dwa_planner_node:
+  ros__parameters:
+    # 로봇 물리적 파라미터
+    max_speed: 3.0  # 최대 속도 [m/s]
+    min_speed: 0.5  # 최소 속도 [m/s]
+    max_accel: 3.0  # 최대 가속도 [m/s^2]
+    max_decel: 3.0  # 최대 감속도 [m/s^2]
+    max_steer_angle: 0.4  # 최대 조향각 [rad]
+    max_steer_angle_rate: 0.5  # 최대 조향각 변화율 [rad/s]
+    wheelbase: 0.325  # 휠베이스 [m]
+    
+    # DWA 파라미터
+    dt: 0.1  # 시간 간격 [s]
+    predict_time: 1.0  # 궤적 예측 시간 [s]
+    num_v_samples: 10  # 속도 샘플 개수
+    num_w_samples: 20  # 각속도 샘플 개수
+    
+    # 비용 가중치
+    obstacle_weight: 2.0  # 장애물 비용 가중치
+    goal_weight: 1.0  # 목표 비용 가중치
+    heading_weight: 1.0  # 방향 비용 가중치
+    velocity_weight: 0.5  # 속도 비용 가중치
+    path_weight: 1.0  # 경로 비용 가중치
+    
+    # 장애물 회피 파라미터
+    robot_radius: 0.2  # 로봇 반경 [m]
+    safety_dist: 0.5  # 장애물로부터의 안전 거리 [m]
+    
+    # 디버깅/시각화 설정
+    publish_trajectories: true  # 후보 궤적 발행 여부
+    max_trajectories_to_publish: 10  # 발행할 최대 후보 궤적 수 

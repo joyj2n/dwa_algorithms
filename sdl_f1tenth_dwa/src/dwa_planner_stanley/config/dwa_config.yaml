@@ -1,0 +1,36 @@
+dwa_planner:
+  # Basic parameters
+  look_ahead_point: 50              # Number of points to look ahead in the path
+  max_speed_ms: 8.0                 # Maximum speed (m/s)
+  min_speed_ms: 0.5                 # Minimum speed (m/s)
+  max_accel_ms: 3.0                 # Maximum acceleration (m/s^2)
+  max_steering_rad: 0.5             # Maximum steering angle (rad)
+  min_steering_rad: -0.5            # Minimum steering angle (rad)
+  max_steering_rate_rad: 1.0        # Maximum steering rate (rad/s)
+  wheelbase: 0.33                   # Vehicle wheelbase (m)
+  
+  # DWA algorithm parameters
+  num_speed_sample: 7               # Number of speed samples
+  num_steering_sample: 11           # Number of steering samples
+  predict_time: 2.0                 # Time to predict ahead (s)
+  dt: 0.1                           # Time step for simulation (s)
+  steer_window_rad: 0.2             # Steering window for dynamic window (rad)
+  velocity_window_ms: 2.0           # Velocity window for dynamic window (m/s)
+  
+  # Cost function weights
+  weight_to_goal: 0.5               # Weight for heading cost
+  weight_speed: 0.1                 # Weight for speed cost
+  weight_obstacle: 2.0              # Weight for obstacle cost
+  
+  # Grid parameters for obstacle cost
+  grid_size: 0.2                    # Grid size (m)
+  grid_forward_range: 5.0           # Grid forward range (m)
+  grid_backward_range: 1.0          # Grid backward range (m)
+  grid_side_range: 3.0              # Grid side range (m)
+  
+  # Vehicle parameters
+  vehicle_width: 0.2                # Vehicle width (m)
+  vehicle_length: 0.4               # Vehicle length (m)
+  
+  # Safety parameters
+  obstacle_safety_distance: 0.5     # Safety distance to obstacles (m) 

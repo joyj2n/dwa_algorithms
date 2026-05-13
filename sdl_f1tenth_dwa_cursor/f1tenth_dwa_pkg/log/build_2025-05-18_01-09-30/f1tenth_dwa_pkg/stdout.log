@@ -1,0 +1,84 @@
+running egg_info
+creating build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info
+writing build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/PKG-INFO
+writing dependency_links to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/dependency_links.txt
+writing entry points to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/entry_points.txt
+writing requirements to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/requires.txt
+writing top-level names to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/top_level.txt
+writing manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+reading manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+writing manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg
+copying src/f1tenth_dwa_pkg/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/visualization
+copying src/f1tenth_dwa_pkg/visualization/visualization_node.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/visualization
+copying src/f1tenth_dwa_pkg/visualization/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/visualization
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller
+copying src/f1tenth_dwa_pkg/controller/dwa_stanley_node.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller
+copying src/f1tenth_dwa_pkg/controller/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/utils
+copying src/f1tenth_dwa_pkg/controller/utils/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/utils
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/core
+copying src/f1tenth_dwa_pkg/controller/core/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/core
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+copying src/f1tenth_dwa_pkg/controller/algorithm/dwa_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+copying src/f1tenth_dwa_pkg/controller/algorithm/dwa_core_py.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+copying src/f1tenth_dwa_pkg/controller/algorithm/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+copying src/f1tenth_dwa_pkg/controller/algorithm/stanley_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm
+running install
+running install_lib
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/visualization
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/visualization/visualization_node.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/visualization
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/visualization/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/visualization
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/dwa_stanley_node.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/utils
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/utils/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/utils
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/core
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/core/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/core
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/dwa_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/dwa_core_py.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/algorithm/stanley_controller.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/controller/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller
+copying /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/build/lib/f1tenth_dwa_pkg/__init__.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/visualization/visualization_node.py to visualization_node.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/visualization/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/dwa_stanley_node.py to dwa_stanley_node.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/utils/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/core/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/dwa_controller.py to dwa_controller.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/dwa_core_py.py to dwa_core_py.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/algorithm/stanley_controller.py to stanley_controller.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/controller/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg/__init__.py to __init__.cpython-38.pyc
+running install_data
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/ament_index
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/ament_index/resource_index
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/ament_index/resource_index/packages
+copying resource/f1tenth_dwa_pkg -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/config
+copying src/f1tenth_dwa_pkg/config/dwa_params.yaml -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/config
+copying src/f1tenth_dwa_pkg/config/stanley_params.yaml -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/config
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/launch
+copying src/f1tenth_dwa_pkg/launch/launch_dwa_stanley.py -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/launch
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/data
+copying src/f1tenth_dwa_pkg/data/circular_path.npy -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/data
+copying src/f1tenth_dwa_pkg/data/figure_eight_path.npy -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/data
+copying src/f1tenth_dwa_pkg/data/oval_path.npy -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/data
+creating /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/rviz
+copying src/f1tenth_dwa_pkg/visualization/dwa_visualization.rviz -> /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/share/f1tenth_dwa_pkg/rviz
+running install_egg_info
+Copying build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info to /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/lib/python3.8/site-packages/f1tenth_dwa_pkg-0.1.0-py3.8.egg-info
+running install_scripts
+Installing dwa_stanley_node script to /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/bin
+Installing rviz2_visualization script to /home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/install/f1tenth_dwa_pkg/bin
+writing list of installed files to '/home/user/sdl_f1tenth_dwa_cursor/f1tenth_dwa_pkg/build/f1tenth_dwa_pkg/install.log'

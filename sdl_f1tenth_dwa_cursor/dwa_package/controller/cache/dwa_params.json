@@ -1,0 +1,4 @@
+{
+    "controller_params": "name default_name lah 10 brake 0.3 throttle 0.75 steering 0.8 speed_kmh 40 wheelbase 1.0 max_speed_kmh 40.0 min_speed_kmh 0.0 v_resolution_kmh 1.8 max_yaw_rate_deg 40.0 max_delta_yaw_rate_deg 40.0 yaw_resolution_deg 5.0 goal_gain 1.0 speed_gain 1.0 lat_p 1.0 lat_i 0.05 lat_d 0.2 lon_p 1.5 lon_i 0.0 lon_d 0.1",
+    "timestamp": "2025-04-24 16:17:57"
+}

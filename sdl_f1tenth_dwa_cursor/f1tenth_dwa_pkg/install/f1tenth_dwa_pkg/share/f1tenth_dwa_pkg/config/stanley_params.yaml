@@ -1,0 +1,27 @@
+/**:
+  ros__parameters:
+    # Stanley Controller Parameters
+    k_path: 1.0                   # Path tracking gain
+    k_velocity: 0.5               # Velocity tracking gain
+    wheelbase: 0.3302             # Wheelbase of the vehicle (m)
+    max_steering: 0.4189          # Maximum steering angle (rad)
+    min_steering: -0.4189         # Minimum steering angle (rad)
+    max_steering_rate: 1.0        # Maximum steering rate (rad/s)
+    
+    # Lookahead parameters
+    lookahead_distance: 1.0       # Lookahead distance (m)
+    lookahead_time: 0.5           # Lookahead time (s)
+    
+    # Path tracking parameters
+    path_tracking_tolerance: 0.1  # Path tracking tolerance (m)
+    path_update_rate: 10.0        # Path update rate (Hz)
+    
+    # Speed control parameters
+    speed_control_enabled: true   # Enable/disable speed control
+    speed_p_gain: 1.0             # Proportional gain for speed control
+    speed_i_gain: 0.1             # Integral gain for speed control
+    speed_d_gain: 0.0             # Derivative gain for speed control
+    
+    # Smoothing parameters
+    steering_smoothing: 0.5       # Steering smoothing factor (0-1)
+    speed_smoothing: 0.5          # Speed smoothing factor (0-1) 

@@ -1,0 +1,235 @@
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found rclpy: 1.0.13 (/opt/ros/foxy/share/rclpy/cmake)
+-- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+-- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+-- Found visualization_msgs: 2.0.5 (/opt/ros/foxy/share/visualization_msgs/cmake)
+-- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)
+-- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)
+-- Found tf2_geometry_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)
+-- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+-- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+-- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+-- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.8.so
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/user/sdl_f1tenth_dwa/build/dwa_planner_stanley
+[  2%] Built target dwa_planner_stanley__cpp
+[ 12%] Built target dwa_planner_stanley__rosidl_generator_c
+[ 21%] Built target dwa_planner_stanley__rosidl_typesupport_cpp
+[ 31%] Built target dwa_planner_stanley__rosidl_typesupport_c
+[ 41%] Built target dwa_planner_stanley__rosidl_typesupport_introspection_c
+[ 51%] Built target dwa_planner_stanley__rosidl_typesupport_introspection_cpp
+[ 60%] Built target dwa_planner_stanley__rosidl_typesupport_fastrtps_cpp
+[ 70%] Built target dwa_planner_stanley__rosidl_typesupport_fastrtps_c
+[ 70%] Built target dwa_planner_stanley
+[35m[1mScanning dependencies of target dwa_core_node[0m
+[ 73%] Built target dwa_planner_stanley__py
+[35m[1mScanning dependencies of target dwa_planner_stanley__python[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/dwa_core_node.dir/src/dwa_core_node.cpp.o[0m
+[ 78%] [32mBuilding C object CMakeFiles/dwa_planner_stanley__python.dir/rosidl_generator_py/dwa_planner_stanley/msg/_dwa_trajectory_s.c.o[0m
+[ 80%] [32mBuilding C object CMakeFiles/dwa_planner_stanley__python.dir/rosidl_generator_py/dwa_planner_stanley/msg/_trajectory_request_s.c.o[0m
+[ 82%] [32m[1mLinking C shared library rosidl_generator_py/dwa_planner_stanley/libdwa_planner_stanley__python.so[0m
+[ 82%] Built target dwa_planner_stanley__python
+[35m[1mScanning dependencies of target dwa_planner_stanley__rosidl_typesupport_introspection_c__pyext[0m
+[35m[1mScanning dependencies of target dwa_planner_stanley__rosidl_typesupport_c__pyext[0m
+[35m[1mScanning dependencies of target dwa_planner_stanley__rosidl_typesupport_fastrtps_c__pyext[0m
+[ 85%] [32mBuilding C object CMakeFiles/dwa_planner_stanley__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/dwa_planner_stanley/_dwa_planner_stanley_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/dwa_planner_stanley__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/dwa_planner_stanley/_dwa_planner_stanley_s.ep.rosidl_typesupport_c.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/dwa_planner_stanley__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/dwa_planner_stanley/_dwa_planner_stanley_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 92%] [32m[1mLinking C shared library rosidl_generator_py/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so[0m
+[ 95%] [32m[1mLinking C shared library rosidl_generator_py/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so[0m
+[ 97%] [32m[1mLinking CXX shared library rosidl_generator_py/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so[0m
+[ 97%] Built target dwa_planner_stanley__rosidl_typesupport_introspection_c__pyext
+[ 97%] Built target dwa_planner_stanley__rosidl_typesupport_c__pyext
+[ 97%] Built target dwa_planner_stanley__rosidl_typesupport_fastrtps_c__pyext
+[100%] [32m[1mLinking CXX executable dwa_core_node[0m
+[100%] Built target dwa_core_node
+-- Install configuration: ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/ament_index/resource_index/rosidl_interfaces/dwa_planner_stanley
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/dwa_trajectory.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__functions.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__functions.c
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__type_support.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__functions.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__functions.c
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__type_support.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__struct.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__struct.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/rosidl_generator_c__visibility_control.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/trajectory_request.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/library_path.sh
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/library_path.dsv
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_generator_c.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_generator_c.so" to ""
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__rosidl_typesupport_fastrtps_c.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_fastrtps_c.so" to ""
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__rosidl_typesupport_fastrtps_cpp.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dds_fastrtps
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__rosidl_typesupport_introspection_c.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__type_support.c
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__rosidl_typesupport_introspection_c.h
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__type_support.c
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_c.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_c.so" to ""
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__traits.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__type_support.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__traits.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__builder.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__builder.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__type_support.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__struct.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__struct.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/trajectory_request.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/dwa_trajectory.hpp
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__rosidl_typesupport_introspection_cpp.hpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/trajectory_request__type_support.cpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/include/dwa_planner_stanley/msg/detail/dwa_trajectory__type_support.cpp
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__rosidl_typesupport_cpp.so" to ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/pythonpath.sh
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/pythonpath.dsv
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/__init__.py
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/__init__.py'...
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/_trajectory_request_s.c
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/__init__.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/_dwa_trajectory_s.c
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/_dwa_trajectory.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/_trajectory_request.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so" to ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so" to ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_planner_stanley_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so" to ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__python.so
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/libdwa_planner_stanley__python.so" to ""
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/msg/TrajectoryRequest.idl
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/msg/DWATrajectory.idl
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/msg/TrajectoryRequest.msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/msg/DWATrajectory.msg
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/dwa_planner_stanley/dwa_core_node
+-- Set runtime path of "/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/dwa_planner_stanley/dwa_core_node" to ""
+-- Up-to-date: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/visualization_node.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/generate_sample_path.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/paths
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/paths/default.npy
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_stanley_node.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/utils
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/visualization.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_core.pyx
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/config
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/__init__.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_python.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/stanley_controller.py
+Listing '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/__init__.py'...
+Listing '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/config'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_python.py'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/dwa_stanley_node.py'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/generate_sample_path.py'...
+Listing '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/__init__.py'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/_dwa_trajectory.py'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/msg/_trajectory_request.py'...
+Listing '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/paths'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/stanley_controller.py'...
+Listing '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/utils'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/visualization.py'...
+Compiling '/home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/python3.8/site-packages/dwa_planner_stanley/visualization_node.py'...
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/dwa_planner_stanley/dwa_stanley_node.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/lib/dwa_planner_stanley/visualization_node.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/config
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/config/stanley_config.yaml
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/config/stanley_params.yaml
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/config/dwa_stanley.rviz
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/config/dwa_config.yaml
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/config/dwa_params.yaml
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/launch
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/launch/rviz2_visualization.launch.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/launch/dwa_stanley.launch.py
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/path
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/path/default.npy
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/rviz
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/rviz/dwa_stanley.rviz
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/ament_index/resource_index/package_run_dependencies/dwa_planner_stanley
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/ament_index/resource_index/parent_prefix_path/dwa_planner_stanley
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/ament_prefix_path.sh
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/ament_prefix_path.dsv
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/path.sh
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/environment/path.dsv
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/local_setup.bash
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/local_setup.sh
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/local_setup.zsh
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/local_setup.dsv
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.dsv
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/ament_index/resource_index/packages/dwa_planner_stanley
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_generator_cExport.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_cExport.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_generator_cppExport.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanley__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/rosidl_cmake-extras.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/ament_cmake_export_targets-extras.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanleyConfig.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/cmake/dwa_planner_stanleyConfig-version.cmake
+-- Installing: /home/user/sdl_f1tenth_dwa/install/dwa_planner_stanley/share/dwa_planner_stanley/package.xml

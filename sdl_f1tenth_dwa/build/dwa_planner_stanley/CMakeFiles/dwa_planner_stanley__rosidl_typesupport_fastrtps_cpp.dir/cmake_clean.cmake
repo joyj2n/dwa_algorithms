@@ -1,0 +1,15 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/dwa_planner_stanley__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwa_planner_stanley/msg/detail/dds_fastrtps/dwa_trajectory__type_support.cpp.o"
+  "CMakeFiles/dwa_planner_stanley__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwa_planner_stanley/msg/detail/dds_fastrtps/trajectory_request__type_support.cpp.o"
+  "libdwa_planner_stanley__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libdwa_planner_stanley__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/dwa_planner_stanley/msg/detail/dds_fastrtps/dwa_trajectory__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/dwa_planner_stanley/msg/detail/dds_fastrtps/trajectory_request__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/dwa_planner_stanley/msg/detail/dwa_trajectory__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/dwa_planner_stanley/msg/detail/trajectory_request__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/dwa_planner_stanley__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

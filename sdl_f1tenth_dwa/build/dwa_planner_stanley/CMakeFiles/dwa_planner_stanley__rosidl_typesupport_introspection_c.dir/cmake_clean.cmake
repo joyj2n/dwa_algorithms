@@ -1,0 +1,15 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/dwa_planner_stanley__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwa_planner_stanley/msg/detail/dwa_trajectory__type_support.c.o"
+  "CMakeFiles/dwa_planner_stanley__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwa_planner_stanley/msg/detail/trajectory_request__type_support.c.o"
+  "libdwa_planner_stanley__rosidl_typesupport_introspection_c.pdb"
+  "libdwa_planner_stanley__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/dwa_planner_stanley/msg/detail/dwa_trajectory__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/dwa_planner_stanley/msg/detail/dwa_trajectory__type_support.c"
+  "rosidl_typesupport_introspection_c/dwa_planner_stanley/msg/detail/trajectory_request__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/dwa_planner_stanley/msg/detail/trajectory_request__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/dwa_planner_stanley__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

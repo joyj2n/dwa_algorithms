@@ -1,0 +1,8 @@
+stanley_params:
+  # Stanley controller parameters
+  gain: 2.0                   # Stanley gain (k)
+  k_softness: 1.0             # Softness parameter for Stanley controller
+  steering_limit: 0.45        # Maximum steering angle [rad]
+  max_speed: 5.0              # Maximum speed [m/s]
+  min_speed: 0.0              # Minimum speed [m/s]
+  wheelbase: 0.33             # Vehicle wheelbase [m] 

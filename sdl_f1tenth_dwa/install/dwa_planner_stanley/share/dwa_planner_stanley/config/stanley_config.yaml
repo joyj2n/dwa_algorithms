@@ -1,0 +1,22 @@
+stanley_controller:
+  # Basic parameters
+  wheelbase: 0.33                  # Vehicle wheelbase (m)
+  k_gain: 2.5                      # Stanley gain for cross-track error
+  k_soft: 1.0                      # Softening gain
+  max_steering_angle: 0.5          # Maximum steering angle (rad)
+  
+  # Lookahead parameters
+  lookahead_distance: 1.0          # Lookahead distance (m)
+  lookahead_points: 5              # Number of lookahead points
+  
+  # Speed control parameters
+  target_speed: 2.0                # Default target speed (m/s)
+  max_speed: 8.0                   # Maximum allowable speed (m/s)
+  min_speed: 0.5                   # Minimum allowable speed (m/s)
+  speed_lookahead: 10              # Points to look ahead for speed planning
+  
+  # Path tracking parameters
+  path_interp_distance: 0.1        # Path interpolation distance (m)
+  
+  # Safety parameters
+  max_steering_change_rate: 0.3    # Maximum steering change rate (rad/s) 

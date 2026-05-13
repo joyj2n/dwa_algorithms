@@ -1,0 +1,40 @@
+# DWA Controller Parameters for F1TENTH
+
+# Timer settings
+timer_period: 0.2  # control loop period (seconds)
+
+# Path following settings
+lookahead_wp: 5  # number of lookahead waypoints
+
+# Vehicle limitations
+max_speed_kmh: 20.0  # maximum speed [km/h]
+min_speed_kmh: 0.0   # minimum speed [km/h]
+max_accel_kmh: 8.0  # maximum acceleration [km/h²]
+
+max_steering_deg: 25.0    # maximum steering angle [deg]
+min_steering_deg: -25.0   # minimum steering angle [deg]
+max_steering_rate_deg: 12.0  # maximum steering rate [deg/s]
+
+steer_window_deg: 20.0     # steering window [deg]
+velocity_window_kmh: 8.0  # velocity window [km/h]
+
+# Vehicle properties
+wheelbase: 0.3302  # wheelbase [m] - F1TENTH car
+
+# DWA algorithm settings
+num_speed_sample: 2      # number of speed samples
+num_steering_sample: 5   # number of steering samples
+predict_time: 0.5        # prediction time [s]
+dt: 0.2                  # simulation time step [s]
+
+# Cost weights
+weight_to_goal: 0.5   # weight for heading to goal cost
+weight_speed: 1.5     # weight for speed cost
+weight_obstacle: 1.0  # weight for obstacle cost
+
+# Obstacle grid settings
+grid_size: 0.3               # grid size [m]
+grid_forward_range: 1.5      # grid forward range [m]
+grid_backward_range: 0.3     # grid backward range [m]
+grid_side_range: 0.8         # grid side range [m]
+max_obstacle_range: 2.0      # maximum obstacle range [m] 

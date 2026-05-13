@@ -1,0 +1,4 @@
+msg/DWATrajectory.idl
+msg/DWATrajectory.msg
+msg/TrajectoryRequest.idl
+msg/TrajectoryRequest.msg

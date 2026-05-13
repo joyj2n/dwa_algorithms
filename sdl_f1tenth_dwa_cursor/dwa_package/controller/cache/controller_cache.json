@@ -1,0 +1,5 @@
+{
+  "controller_type": "PID",
+  "controller_parameters": "lon_p 0.4 lon_i 0.16 lon_d 0.11 lah 65 brake 0.6 throttle 1.0 max_steering 35.0 min_steering -35.0 max_steering_rate 10.0 max_speed 40.0 min_speed 10.0 num_speed_sample 6 num_steering_sample 17 max_accel 15.0 wheelbase 2.7 predict_time 2.0 dt 0.05 grid_size 0.3 grid_forward_range 20.0 grid_backward_range 5.0 grid_side_range 12.5 weight_to_goal 0.5 weight_speed 3.0 weight_obstacle 0.7 steer_window 30 velocity_window 50 name None",
+  "timestamp": 1745996475
+}

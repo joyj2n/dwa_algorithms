@@ -1,0 +1,7 @@
+{
+  "package_name": "dwa_planner_stanley",
+  "non_idl_tuples": [
+    "/home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley:msg/TrajectoryRequest.msg",
+    "/home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley:msg/DWATrajectory.msg"
+  ]
+}

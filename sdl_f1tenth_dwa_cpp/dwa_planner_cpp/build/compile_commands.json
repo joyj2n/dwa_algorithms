@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/build",
+  "command": "/usr/bin/c++  -DDEFAULT_RMW_IMPLEMENTATION=rmw_fastrtps_cpp -DRCUTILS_ENABLE_FAULT_INJECTION -DSPDLOG_COMPILED_LIB -I/home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/include -I/usr/include/eigen3 -isystem /opt/ros/foxy/include    -Wall -Wextra -Wpedantic -std=gnu++14 -o CMakeFiles/dwa_planner_node.dir/src/dwa_planner_node.cpp.o -c /home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/src/dwa_planner_node.cpp",
+  "file": "/home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/src/dwa_planner_node.cpp"
+},
+{
+  "directory": "/home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/build",
+  "command": "/usr/bin/c++  -DDEFAULT_RMW_IMPLEMENTATION=rmw_fastrtps_cpp -DRCUTILS_ENABLE_FAULT_INJECTION -DSPDLOG_COMPILED_LIB -Ddwa_planner_EXPORTS -I/home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/include -I/usr/include/eigen3 -isystem /opt/ros/foxy/include  -fPIC   -Wall -Wextra -Wpedantic -std=gnu++14 -o CMakeFiles/dwa_planner.dir/src/dwa_planner.cpp.o -c /home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/src/dwa_planner.cpp",
+  "file": "/home/user/sdl_f1tenth_dwa_cpp/dwa_planner_cpp/src/dwa_planner.cpp"
+}
+]

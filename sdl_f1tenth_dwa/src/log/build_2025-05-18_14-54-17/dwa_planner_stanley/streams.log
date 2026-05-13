@@ -1,0 +1,58 @@
+[0.011s] Invoking command in '/home/user/sdl_f1tenth_dwa/src/build/dwa_planner_stanley': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/rqt_carla_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_waypoint_publisher:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ackermann_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_bridge:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_spawn_objects:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_manual_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ad_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/ros_compatibility:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_walker_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_twist_to_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_scenario_runner:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_common:/home/user/ros2_ws/install/ros2_practice:/home/user/ros2_main_ws/install/ros2_main_pc:/home/user/carla-ros-bridge/install/carla_ad_demo:/home/user/carla-ros-bridge/install/rviz_carla_plugin:/home/user/carla-ros-bridge/install/rqt_carla_control:/home/user/carla-ros-bridge/install/pcl_recorder:/home/user/carla-ros-bridge/install/carla_waypoint_publisher:/home/user/carla-ros-bridge/install/carla_ackermann_control:/home/user/carla-ros-bridge/install/carla_ros_bridge:/home/user/carla-ros-bridge/install/carla_spawn_objects:/home/user/carla-ros-bridge/install/carla_manual_control:/home/user/carla-ros-bridge/install/carla_ad_agent:/home/user/carla-ros-bridge/install/ros_compatibility:/home/user/carla-ros-bridge/install/carla_waypoint_types:/home/user/carla-ros-bridge/install/carla_walker_agent:/home/user/carla-ros-bridge/install/carla_twist_to_control:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner_types:/home/user/carla-ros-bridge/install/carla_ackermann_msgs:/home/user/carla-ros-bridge/install/carla_msgs:/home/user/carla-ros-bridge/install/carla_common:/opt/ros/foxy /usr/bin/cmake /home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley -DCMAKE_INSTALL_PREFIX=/home/user/sdl_f1tenth_dwa/src/install/dwa_planner_stanley
+[0.102s] -- The C compiler identification is GNU 9.4.0
+[0.194s] -- The CXX compiler identification is GNU 9.4.0
+[0.202s] -- Check for working C compiler: /usr/bin/cc
+[0.284s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.286s] -- Detecting C compiler ABI info
+[0.383s] -- Detecting C compiler ABI info - done
+[0.391s] -- Detecting C compile features
+[0.391s] -- Detecting C compile features - done
+[0.393s] -- Check for working CXX compiler: /usr/bin/c++
+[0.483s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.484s] -- Detecting CXX compiler ABI info
+[0.574s] -- Detecting CXX compiler ABI info - done
+[0.582s] -- Detecting CXX compile features
+[0.582s] -- Detecting CXX compile features - done
+[0.586s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.615s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.615s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.778s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[0.831s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.841s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.925s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[0.949s] -- Found FastRTPS: /opt/ros/foxy/include  
+[1.026s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.078s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[1.081s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.082s] -- Looking for pthread.h
+[1.167s] -- Looking for pthread.h - found
+[1.167s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.236s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[1.236s] -- Looking for pthread_create in pthreads
+[1.313s] -- Looking for pthread_create in pthreads - not found
+[1.314s] -- Looking for pthread_create in pthread
+[1.414s] -- Looking for pthread_create in pthread - found
+[1.415s] -- Found Threads: TRUE  
+[1.534s] -- Found rclpy: 1.0.13 (/opt/ros/foxy/share/rclpy/cmake)
+[1.536s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[1.562s] -- Found nav_msgs: 2.0.5 (/opt/ros/foxy/share/nav_msgs/cmake)
+[1.612s] -- Found visualization_msgs: 2.0.5 (/opt/ros/foxy/share/visualization_msgs/cmake)
+[1.662s] -- Found tf2: 0.13.14 (/opt/ros/foxy/share/tf2/cmake)
+[1.673s] -- Found tf2_ros: 0.13.14 (/opt/ros/foxy/share/tf2_ros/cmake)
+[1.914s] -- Found tf2_geometry_msgs: 0.13.14 (/opt/ros/foxy/share/tf2_geometry_msgs/cmake)
+[1.923s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/foxy/share/eigen3_cmake_module/cmake)
+[1.927s] -- Found Eigen3: TRUE (found version "3.3.7") 
+[1.946s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[1.978s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[2.084s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:229 (message):
+[2.085s]   Packages installing interfaces must include
+[2.085s]   '<member_of_group>rosidl_interface_packages</member_of_group>' in their
+[2.085s]   package.xml
+[2.085s] Call Stack (most recent call first):
+[2.085s]   CMakeLists.txt:28 (rosidl_generate_interfaces)
+[2.085s] 
+[2.085s] 
+[2.086s] -- Configuring incomplete, errors occurred!
+[2.086s] See also "/home/user/sdl_f1tenth_dwa/src/build/dwa_planner_stanley/CMakeFiles/CMakeOutput.log".
+[2.086s] See also "/home/user/sdl_f1tenth_dwa/src/build/dwa_planner_stanley/CMakeFiles/CMakeError.log".
+[2.092s] Invoked command in '/home/user/sdl_f1tenth_dwa/src/build/dwa_planner_stanley' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/rqt_carla_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_waypoint_publisher:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ackermann_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_bridge:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_spawn_objects:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_manual_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ad_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/ros_compatibility:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_walker_agent:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_twist_to_control:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_ros_scenario_runner:/home/user/pnu-class-distribution/SDL-CARLA-ROS-BRIDGE/install/carla_common:/home/user/ros2_ws/install/ros2_practice:/home/user/ros2_main_ws/install/ros2_main_pc:/home/user/carla-ros-bridge/install/carla_ad_demo:/home/user/carla-ros-bridge/install/rviz_carla_plugin:/home/user/carla-ros-bridge/install/rqt_carla_control:/home/user/carla-ros-bridge/install/pcl_recorder:/home/user/carla-ros-bridge/install/carla_waypoint_publisher:/home/user/carla-ros-bridge/install/carla_ackermann_control:/home/user/carla-ros-bridge/install/carla_ros_bridge:/home/user/carla-ros-bridge/install/carla_spawn_objects:/home/user/carla-ros-bridge/install/carla_manual_control:/home/user/carla-ros-bridge/install/carla_ad_agent:/home/user/carla-ros-bridge/install/ros_compatibility:/home/user/carla-ros-bridge/install/carla_waypoint_types:/home/user/carla-ros-bridge/install/carla_walker_agent:/home/user/carla-ros-bridge/install/carla_twist_to_control:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner:/home/user/carla-ros-bridge/install/carla_ros_scenario_runner_types:/home/user/carla-ros-bridge/install/carla_ackermann_msgs:/home/user/carla-ros-bridge/install/carla_msgs:/home/user/carla-ros-bridge/install/carla_common:/opt/ros/foxy /usr/bin/cmake /home/user/sdl_f1tenth_dwa/src/dwa_planner_stanley -DCMAKE_INSTALL_PREFIX=/home/user/sdl_f1tenth_dwa/src/install/dwa_planner_stanley

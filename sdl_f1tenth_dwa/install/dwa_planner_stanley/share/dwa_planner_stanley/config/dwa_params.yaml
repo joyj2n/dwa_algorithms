@@ -1,0 +1,36 @@
+dwa_params:
+  # Vehicle parameters
+  wheelbase: 0.33              # Vehicle wheelbase [m]
+  
+  # Speed/acceleration parameters
+  max_speed: 5.0               # Maximum speed [m/s]
+  min_speed: 0.0               # Minimum speed [m/s]
+  max_yaw_rate: 1.0            # Maximum yaw rate [rad/s]
+  max_acceleration: 2.0        # Maximum acceleration [m/s²]
+  
+  # Steering parameters
+  max_steering_angle: 0.45     # Maximum steering angle [rad]
+  max_steering_rate: 0.8       # Maximum steering angle rate [rad/s]
+  
+  # DWA sampling parameters
+  velocity_resolution: 0.2     # Velocity resolution for sampling [m/s]
+  yaw_rate_resolution: 0.05    # Yaw rate resolution for sampling [rad/s]
+  dt: 0.1                      # Time step for motion prediction [s]
+  predict_time: 2.0            # Time horizon for motion prediction [s]
+  
+  # Goal parameters
+  goal_tolerance: 0.3          # Goal tolerance [m]
+  stop_speed: 0.5              # Speed at which to stop [m/s]
+  look_ahead_point: 10         # Number of points to look ahead for goal
+  
+  # Obstacle parameters
+  robot_radius: 0.3            # Robot radius [m]
+  
+  # Cost weights
+  weight_goal: 1.0             # Weight for goal cost
+  weight_speed: 0.5            # Weight for speed cost
+  weight_obstacle: 2.0         # Weight for obstacle cost
+  weight_steering: 0.3         # Weight for steering cost
+  
+  # Update rate
+  update_rate: 10.0            # DWA update rate [Hz] 

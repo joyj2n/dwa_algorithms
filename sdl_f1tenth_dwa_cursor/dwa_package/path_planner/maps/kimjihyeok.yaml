@@ -1,0 +1,10 @@
+image: kimjihyeok.pgm
+mode: trinary
+resolution: 0.055547318830161715
+origin: [-2.059906005859375, -2.0499608516693115, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.25
+start: [5, 5, 0]
+goal: [246, 246, 0]
+

@@ -1,0 +1,16 @@
+[0.414s] Invoking command in '/home/user/sdl_f1tenth_dwa_cursor': PYTHONPATH=/home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/f1tenth_dwa_pkg build --build-base /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build install --record /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/install.log --single-version-externally-managed install_data
+[0.562s] running egg_info
+[0.562s] writing build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/PKG-INFO
+[0.562s] writing dependency_links to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/dependency_links.txt
+[0.562s] writing entry points to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/entry_points.txt
+[0.562s] writing requirements to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/requires.txt
+[0.562s] writing top-level names to build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/top_level.txt
+[0.583s] reading manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+[0.584s] writing manifest file 'build/f1tenth_dwa_pkg/f1tenth_dwa_pkg.egg-info/SOURCES.txt'
+[0.584s] running build
+[0.584s] running build_py
+[0.584s] running install
+[0.585s] running install_lib
+[0.586s] error: can't copy 'resource/f1tenth_dwa_pkg': doesn't exist or not a regular file
+[0.586s] running install_data
+[0.596s] Invoked command in '/home/user/sdl_f1tenth_dwa_cursor' returned '1': PYTHONPATH=/home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/user/sdl_f1tenth_dwa_cursor/install/f1tenth_dwa_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/f1tenth_dwa_pkg build --build-base /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/build install --record /home/user/sdl_f1tenth_dwa_cursor/build/f1tenth_dwa_pkg/install.log --single-version-externally-managed install_data

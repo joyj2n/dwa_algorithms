@@ -1,0 +1,4 @@
+source;share/dwa_planner_stanley/local_setup.bash
+source;share/dwa_planner_stanley/local_setup.dsv
+source;share/dwa_planner_stanley/local_setup.sh
+source;share/dwa_planner_stanley/local_setup.zsh
